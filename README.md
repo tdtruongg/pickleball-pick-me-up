@@ -3,7 +3,7 @@
 [![CI](https://github.com/tdtruongg/pickleball-pick-me-up/actions/workflows/ci.yml/badge.svg)](https://github.com/tdtruongg/pickleball-pick-me-up/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL-black)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF)
 
 A browser-based 3D pickleball game to play with friends on desktop and mobile. This is a side project where I practise real-time systems: deterministic physics, game-loop architecture and (next) server-authoritative multiplayer.
 
